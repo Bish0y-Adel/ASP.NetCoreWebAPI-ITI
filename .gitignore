@@ -1,0 +1,42 @@
+# Ignore video files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.webm
+
+# .NET build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Logs & temp files
+*.log
+*.tmp
+
+# Rider / VSCode
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# pdf and other generated files
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.exe
+*.so
+*.dylib
+*.log
+*.tmp
