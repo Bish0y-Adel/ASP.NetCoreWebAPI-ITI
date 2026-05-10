@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="API_ITI_Demo/API_ITI_Demo.csproj" />
+  <Project Path="WebClient/WebClient.csproj" Id="f7f524db-69fe-47c0-98b3-953a3fa61020" />
+</Solution>
